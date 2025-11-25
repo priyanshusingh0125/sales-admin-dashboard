@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import Header from "../components/common/Header";
+import Footer from "../components/common/Footer";
 import StatCard from "../components/common/StatCard";
 import DailyOrdersChart from "../components/orders/DailyOrdersChart";
 import OrdersTable from "../components/orders/OrdersTable";
@@ -53,6 +54,7 @@ const OrdersPage = () => {
 					<OrdersTable/>
        
 			</main>
+			<Footer />
 		</div>
 	);
 };

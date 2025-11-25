@@ -1,5 +1,5 @@
 import Header from "../components/common/Header";
-
+import Footer from "../components/common/Footer";
 import OverviewCards from "../components/analytics/OverviewCards";
 import RevenueChart from "../components/analytics/RevenueChart";
 import ChannelPerformance from "../components/analytics/ChannelPerformance";
@@ -26,6 +26,7 @@ const AnalyticsPage = () => {
 
 				<AIPoweredInsights />
 			</main>
+			<Footer />
 		</div>
 	);
 };

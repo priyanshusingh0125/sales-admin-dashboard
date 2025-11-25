@@ -1,4 +1,5 @@
 import Header from "../components/common/Header";
+import Footer from "../components/common/Footer";
 import ConnectedAccounts from "../components/settings/ConnectedAccounts";
 import DangerZone from "../components/settings/DangerZone";
 import Notifications from "../components/settings/Notifications";
@@ -16,6 +17,7 @@ const SettingsPage = () => {
 				<ConnectedAccounts />
 				<DangerZone />
 			</main>
+			<Footer />
 		</div>
 	);
 };
