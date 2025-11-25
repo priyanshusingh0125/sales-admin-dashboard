@@ -1,6 +1,6 @@
 import Header from "../components/common/Header";
 import { motion } from "framer-motion";
-import StatCard from "../components/common/statcard";
+import StatCard from "../components/common/StatCard";
 import UsersTable from "../components/users/UsersTable";
 import UserGrowthChart from "../components/users/UserGrowthChart";
 import UserActivityHeatMap from "../components/users/UserActivityHeatMap";

@@ -3,7 +3,7 @@ import SalesOverviewChart from "../components/sales/SalesOverviewChart";
 import SalesByCategory from "../components/sales/SalesByCategory";
 import DailySalesTrendChart from "../components/sales/DailySalesTrendChart";
 import Header from "../components/common/Header";
-import StatCard from "../components/common/statcard";
+import StatCard from "../components/common/StatCard";
 import { CreditCard, DollarSign, ShoppingCart, TrendingUp } from "lucide-react";
 
 

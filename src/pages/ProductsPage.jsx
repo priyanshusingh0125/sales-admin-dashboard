@@ -1,5 +1,5 @@
 import Header from "../components/common/Header";
-import StatCard from "../components/common/statcard";
+import StatCard from "../components/common/StatCard";
 import ProductTable from "../components/products/ProductTable";
 import { Package, TrendingUp, AlertTriangle, DollarSign } from "lucide-react"; // assuming you're using lucide-react
 
