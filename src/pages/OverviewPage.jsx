@@ -4,6 +4,7 @@ import StatCard from '../components/common/statcard';
 import SalesOverviewChart from '../components/overview/SalesOverviewChart';
 import CategoryDistributionChart from '../components/overview/CategoryDistributionChart';
 import SalesChannelChart from '../components/overview/SalesChannelChart';
+import Footer from '../components/common/Footer';
 
 import { motion } from 'framer-motion';
 import { BarChart2, ShoppingBag, Users, Zap } from 'lucide-react';
@@ -40,7 +41,7 @@ const OverviewPage = () => {
         </div>
 
       </main>
-
+      <Footer />
     </div>
   );
 };
